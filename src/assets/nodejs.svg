@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="nodeHex" x1="20" y1="16" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#83CD29"/>
+      <stop offset="1" stop-color="#3C873A"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 10L110 36.5V89.5L64 116L18 89.5V36.5L64 10Z" fill="url(#nodeHex)"/>
+  <text x="64" y="76" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="38">JS</text>
+</svg>

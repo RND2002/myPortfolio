@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="sentryGrad" x1="20" y1="20" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FB4226"/>
+      <stop offset="1" stop-color="#6C5FC7"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="100" height="100" rx="22" fill="url(#sentryGrad)"/>
+  <path d="M64 32L96 88H79C79 73 67 61 52 61V52C72 52 88 68 88 88H102L64 22L48 50L56 55L64 41L64 32Z" fill="#FFFFFF"/>
+  <path d="M40 64L30 82H46C46 75 43 69 40 64Z" fill="#FFFFFF"/>
+  <path d="M36 88H64C64 76 54 67 42 67V76C49 76 55 81 55 88H36Z" fill="#FFFFFF"/>
+</svg>

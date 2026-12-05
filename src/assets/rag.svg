@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="ragDoc" x1="16" y1="16" x2="88" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="ragSpark" x1="68" y1="54" x2="114" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="16" width="66" height="86" rx="12" fill="url(#ragDoc)"/>
+  <rect x="32" y="34" width="42" height="7" rx="3.5" fill="#E0F2FE"/>
+  <rect x="32" y="49" width="34" height="7" rx="3.5" fill="#BAE6FD"/>
+  <rect x="32" y="64" width="26" height="7" rx="3.5" fill="#BAE6FD"/>
+  <circle cx="88" cy="84" r="24" fill="#1E293B" stroke="url(#ragSpark)" stroke-width="6"/>
+  <path d="M105 101L116 112" stroke="#F59E0B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M88 70L91.5 80.5L102 84L91.5 87.5L88 98L84.5 87.5L74 84L84.5 80.5L88 70Z" fill="#34D399"/>
+</svg>

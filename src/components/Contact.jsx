@@ -1,4 +1,3 @@
-import React from "react";
 import { CiMail } from "react-icons/ci";
 import { IoCallOutline } from "react-icons/io5";
 import { SiWhatsapp } from "react-icons/si";
@@ -7,7 +6,7 @@ import { FiGithub } from "react-icons/fi";
 import { CiFacebook } from "react-icons/ci";
 function Contact() {
   return (
-    <div id="contact" className="h-screen mt-24  bg-background">
+    <div id="contact" className="mt-16 pb-12 bg-background">
       <div className="flex justify-center items-center">
         <div className="h-1 w-[42%] bg-yellow"></div>
         <div>
@@ -74,8 +73,8 @@ function Contact() {
         <div className="h-1 w-[42%] bg-yellow"></div>
       </div>
       <center>
-        <h2 className="text-2xl sm:text-3xl md:text-6xl text-yellow font-normal mt-28">
-          "Thanks for visiting ."
+        <h2 className="text-2xl sm:text-3xl md:text-6xl text-yellow font-normal mt-12">
+          &ldquo;Thanks for visiting .&rdquo;
         </h2>
       </center>
     </div>

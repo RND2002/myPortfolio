@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="supaGrad" x1="56" y1="60" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#249361"/>
+      <stop offset="1" stop-color="#3ECF8E"/>
+    </linearGradient>
+  </defs>
+  <path d="M72 18L26 74H66L56 112L104 54H64L72 18Z" fill="url(#supaGrad)"/>
+  <path d="M72 18L26 74H66L72 18Z" fill="#3ECF8E"/>
+</svg>
